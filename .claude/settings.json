@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "Read(./secret.txt)"
+    ]
+  }
+}
